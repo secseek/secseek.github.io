@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://secseek.github.io/sitemap.xml
